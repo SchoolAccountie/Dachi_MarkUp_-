@@ -439,6 +439,11 @@ form button {
   font-weight: 700;
   line-height: 150%;
   margin-top: 50px;
+  transition: 0.5s;
+}
+
+form button:hover {
+  background: #063f2a;
 }
 
 #message {
