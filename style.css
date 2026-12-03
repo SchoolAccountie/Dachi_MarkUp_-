@@ -1,0 +1,362 @@
+@import url("https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* add root */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 100vh;
+  max-width: 1840px;
+  margin-inline: auto;
+  line-height: 1.5;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  width: 100%;
+  height: 80px;
+  padding-inline: 10%;
+}
+
+header a {
+  text-decoration: none;
+  color: #9597a5;
+  font-family: "Public Sans";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.108px;
+}
+
+header ul {
+  list-style-type: none;
+  display: flex;
+  gap: 30px;
+}
+
+main {
+  background-color: #fafafa;
+  display: flex;
+  flex-direction: column;
+}
+
+.forMobile {
+  display: none;
+}
+
+#generational {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding-inline: 10%;
+}
+
+#left-one h2 {
+  color: #2d314d;
+  font-family: "Public Sans";
+  font-size: 56px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 64px;
+  letter-spacing: -1px;
+  width: 70%;
+  margin-bottom: 24px;
+}
+
+#left-one p {
+  color: #9597a5;
+  font-family: "Public Sans";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28px;
+  letter-spacing: -0.281px;
+  width: 447px;
+  margin-bottom: 36px;
+}
+
+#left-one button {
+  width: 163px;
+  height: 44px;
+  border-radius: 22px;
+  background: linear-gradient(0deg, #30c88f 0%, #30c88f 100%);
+  color: #fff;
+  font-family: "Public Sans";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 28px;
+  border: none;
+}
+
+#right-one img {
+  max-width: 100%;
+}
+
+#easybank {
+  background-color: #f4f5f7;
+}
+
+#easybank ul {
+  display: flex;
+  justify-content: center;
+  gap: 170px;
+  list-style-type: none;
+  padding-bottom: 92px;
+}
+
+#easybank ul li {
+  width: 255px;
+  height: 278px;
+}
+
+#easybank h2 {
+  margin-top: 96px;
+  color: #2d314d;
+  font-family: "Public Sans";
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 64px;
+  letter-spacing: -0.714px;
+  padding-bottom: 16px;
+}
+
+#easybank p {
+  color: #9597a5;
+  font-family: "Public Sans";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28px;
+  letter-spacing: -0.281px;
+  width: 635px;
+  padding-bottom: 74px;
+}
+
+#easybank ul li p {
+  width: 255px;
+  height: 112px;
+  flex-shrink: 0;
+  color: #9597a5;
+  font-family: "Public Sans";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px;
+  letter-spacing: -0.25px;
+}
+
+#easybank h3 {
+  color: #2d314d;
+  font-family: "Public Sans";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 28px;
+  letter-spacing: -0.429px;
+  padding-bottom: 26px;
+}
+
+#easybank {
+  padding-inline: 10%;
+}
+
+#easybank ul li img {
+  padding-bottom: 40px;
+}
+
+#video {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+video {
+  margin-top: 69px;
+  padding-bottom: 104px;
+}
+
+#left-two h2 {
+  color: #2d314d;
+  font-family: "Public Sans";
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 100%;
+  align-self: stretch;
+  padding-bottom: 24px;
+}
+
+#left-two ul {
+  color: #3e484e;
+  font-family: Outfit;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%;
+  flex: 1 0 0;
+  gap: 8px;
+  padding-left: 30px;
+}
+
+#table {
+  background-color: #f4f5f7;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: 10%;
+  padding-block: 100px;
+}
+
+table {
+  background-color: #ffffff;
+  width: 744px;
+  height: 313px;
+}
+
+table #headers {
+  background-color: #30c88f;
+  text-align: left;
+  color: #ffffff;
+  font-family: Outfit;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%;
+}
+
+#name {
+  padding-left: 10px;
+  padding-right: 100px;
+}
+
+.names {
+  padding-left: 5px;
+}
+
+#age {
+  padding-right: 40px;
+}
+
+#country {
+  padding-right: 70px;
+}
+
+table td {
+  text-align: left;
+  color: #000000;
+  font-family: Outfit;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%;
+  border-bottom: #dddddd solid 2px;
+}
+
+#lasttd td {
+  border-bottom: none;
+}
+
+#latest {
+  padding-inline: 10%;
+}
+
+#latest audio {
+  display: flex;
+  justify-self: center;
+  margin-top: 33px;
+}
+
+#latest ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: space-between;
+}
+
+#latestarticles {
+  margin-top: 34px;
+  color: #2d314d;
+  font-family: "Public Sans";
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 64px; /* 160% */
+  letter-spacing: -0.714px;
+  padding-bottom: 52px;
+}
+
+#latest ul li {
+  overflow: hidden;
+  background-color: #ffffff;
+  width: 306px;
+  height: 430px;
+  border-radius: 5px;
+}
+
+#latest ul li img {
+  width: 100%;
+}
+
+.texts h3 {
+  width: 102px;
+  height: 18px;
+  color: #9597a5;
+  font-family: "Public Sans";
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 18px; /* 180% */
+  letter-spacing: -0.156px;
+  padding-bottom: 16px;
+}
+
+.texts h2 {
+  width: 248.4px;
+  color: #2d314d;
+  font-family: "Public Sans";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 20px; /* 125% */
+  letter-spacing: -0.286px;
+  padding-bottom: 8px;
+}
+
+.texts p {
+  width: 248.4px;
+  height: 72px;
+  color: #9597a5;
+  font-family: "Public Sans";
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 18px; /* 138.462% */
+  letter-spacing: -0.203px;
+}
+
+.texts {
+  padding-inline: 28px;
+  padding-block: 29px;
+}
+
+#articles {
+  display: flex;
+  flex-direction: row;
+}
