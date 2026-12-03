@@ -169,6 +169,32 @@
           </li>
         </ul>
       </section>
+
+      <section id="form">
+        <form action="#">
+          <h2>Contact Us</h2>
+
+          <label for="name">First Name <span>*</span></label>
+          <input required name="name" id="name" type="text" />
+
+          <label for="surname">Last Name <span>*</span></label>
+          <input required name="surname" id="surname" type="text" />
+
+          <label for="email">Email Address <span>*</span></label>
+          <input required name="email" id="email" type="email" />
+
+          <label for="message">Message <span>*</span></label>
+          <input required name="message" id="message" type="text" />
+          <div>
+            <input id="consent" name="consent" required type="checkbox" />
+            <label for="consent"
+              >I consent to being contacted by the team <span>*</span></label
+            >
+          </div>
+
+          <button>Submit</button>
+        </form>
+      </section>
     </main>
   </body>
 </html>
