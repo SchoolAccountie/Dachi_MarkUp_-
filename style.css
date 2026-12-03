@@ -444,3 +444,19 @@ form button {
 #message {
   height: 200px;
 }
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2c314c;
+  width: 100%;
+  height: 191px;
+  padding-inline: 10%;
+}
+
+footer ul {
+  list-style-type: none;
+  display: flex;
+  gap: 13px;
+}
