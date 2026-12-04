@@ -1,7 +1,11 @@
 @import url("https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap");
 
-/* add root */
+:root {
+  --color-green: #30c88f;
+  --color-black: #2c314c;
+  --color-grey: #9597a5;
+}
 
 * {
   margin: 0;
@@ -33,7 +37,7 @@ header {
 
 header a {
   text-decoration: none;
-  color: #9597a5;
+  color: var(--color-grey);
   font-family: "Public Sans";
   font-size: 14px;
   font-style: normal;
@@ -79,7 +83,7 @@ main {
 }
 
 #left-one p {
-  color: #9597a5;
+  color: var(--color-grey);
   font-family: "Public Sans";
   font-size: 18px;
   font-style: normal;
@@ -94,7 +98,7 @@ main {
   width: 163px;
   height: 44px;
   border-radius: 22px;
-  background: linear-gradient(0deg, #30c88f 0%, #30c88f 100%);
+  background: var(--color-green);
   color: #fff;
   font-family: "Public Sans";
   font-size: 14px;
@@ -102,6 +106,12 @@ main {
   font-weight: 700;
   line-height: 28px;
   border: none;
+  transition: 0.5s;
+}
+
+#left-one button:hover {
+  background: #063f2a;
+  cursor: pointer;
 }
 
 #right-one img {
@@ -138,7 +148,7 @@ main {
 }
 
 #easybank p {
-  color: #9597a5;
+  color: var(--color-grey);
   font-family: "Public Sans";
   font-size: 18px;
   font-style: normal;
@@ -153,7 +163,7 @@ main {
   width: 255px;
   height: 112px;
   flex-shrink: 0;
-  color: #9597a5;
+  color: var(--color-grey);
   font-family: "Public Sans";
   font-size: 16px;
   font-style: normal;
@@ -229,10 +239,12 @@ table {
   background-color: #ffffff;
   width: 744px;
   height: 313px;
+  border-collapse: collapse;
+  box-shadow: var(--color-grey) 0px 0px 25px 0px;
 }
 
 table #headers {
-  background-color: #30c88f;
+  background-color: var(--color-green);
   text-align: left;
   color: #ffffff;
   font-family: Outfit;
@@ -317,7 +329,7 @@ table td {
 .texts h3 {
   width: 102px;
   height: 18px;
-  color: #9597a5;
+  color: var(--color-grey);
   font-family: "Public Sans";
   font-size: 10px;
   font-style: normal;
@@ -342,7 +354,7 @@ table td {
 .texts p {
   width: 248.4px;
   height: 72px;
-  color: #9597a5;
+  color: var(--color-grey);
   font-family: "Public Sans";
   font-size: 13px;
   font-style: normal;
@@ -429,7 +441,7 @@ form button {
   gap: 16px;
   align-self: stretch;
   border-radius: 8px;
-  background: #30c88f;
+  background: var(--color-green);
   border: none;
 
   color: #fff;
@@ -444,6 +456,7 @@ form button {
 
 form button:hover {
   background: #063f2a;
+  cursor: pointer;
 }
 
 #message {
@@ -454,7 +467,7 @@ footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: #2c314c;
+  background: var(--color-black);
   width: 100%;
   height: 191px;
   padding-inline: 10%;
@@ -465,3 +478,4 @@ footer ul {
   display: flex;
   gap: 13px;
 }
+
