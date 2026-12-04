@@ -70,6 +70,10 @@ main {
   padding-inline: 10%;
 }
 
+#left-one {
+  gap: 0px;
+}
+
 #left-one h2 {
   color: #2d314d;
   font-family: "Public Sans";
@@ -78,8 +82,9 @@ main {
   font-weight: 400;
   line-height: 64px;
   letter-spacing: -1px;
-  width: 70%;
+  width: 100%;
   margin-bottom: 24px;
+  text-align: start;
 }
 
 #left-one p {
@@ -92,6 +97,7 @@ main {
   letter-spacing: -0.281px;
   width: 447px;
   margin-bottom: 36px;
+  text-align: start;
 }
 
 #left-one button {
@@ -125,7 +131,7 @@ main {
 #easybank ul {
   display: flex;
   justify-content: center;
-  gap: 170px;
+  gap: 20vh;
   list-style-type: none;
   padding-bottom: 92px;
 }
@@ -155,14 +161,13 @@ main {
   font-weight: 400;
   line-height: 28px;
   letter-spacing: -0.281px;
-  width: 635px;
+  max-width: 635px;
   padding-bottom: 74px;
 }
 
 #easybank ul li p {
-  width: 255px;
-  height: 112px;
-  flex-shrink: 0;
+  max-width: 255px;
+  word-wrap: normal;
   color: var(--color-grey);
   font-family: "Public Sans";
   font-size: 16px;
@@ -198,6 +203,7 @@ main {
 }
 
 video {
+  max-width: 90vh;
   margin-top: 69px;
   padding-bottom: 104px;
 }
@@ -237,8 +243,8 @@ video {
 
 table {
   background-color: #ffffff;
-  width: 744px;
-  height: 313px;
+  width: 67vh;
+  height: 28vh;
   border-collapse: collapse;
   box-shadow: var(--color-grey) 0px 0px 25px 0px;
 }
@@ -479,3 +485,101 @@ footer ul {
   gap: 13px;
 }
 
+#navLines:hover + #container {
+  display: block;
+}
+
+#container {
+  display: none;
+}
+
+#mobileNav {
+  display: flex;
+  list-style-type: none;
+  gap: 30px;
+  border-radius: 4px;
+  background: #fff;
+  width: 327px;
+  height: 265px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  position: absolute;
+  left: 55vh;
+}
+
+@media (max-width: 900px) {
+  #easybank ul {
+    flex-direction: column;
+    justify-items: center;
+  }
+
+  #table {
+    flex-direction: column;
+  }
+
+  .forMobile {
+    display: block;
+  }
+
+  .forDesktop {
+    display: none;
+  }
+
+  #right-one {
+    display: none;
+  }
+
+  #left-one {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+  }
+
+  #left-one h2 {
+    width: 100%;
+    text-align: center;
+  }
+
+  #left-one p {
+    text-align: center;
+  }
+
+  #left-one button {
+    margin-bottom: 50px;
+  }
+
+  #easybank h2 {
+    text-align: center;
+  }
+
+  #easybank p {
+    text-align: center;
+  }
+
+  #easybank ul {
+    align-items: center;
+  }
+
+  #easybank ul li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #table {
+    align-items: baseline;
+  }
+
+  #table ul {
+    margin-bottom: 50px;
+  }
+
+  #right-two {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
