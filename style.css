@@ -569,17 +569,35 @@ footer ul {
     align-items: center;
   }
 
-  #table {
-    align-items: baseline;
-  }
-
   #table ul {
     margin-bottom: 50px;
+  }
+
+  #table {
+    align-items: unset;
   }
 
   #right-two {
     display: flex;
     justify-content: center;
     align-items: center;
+  }
+
+  #latest ul {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5vh;
+  }
+
+  #socmedia ul {
+    flex-direction: column;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 5vh;
+    height: 320px;
+    padding-block: 5vh;
   }
 }
